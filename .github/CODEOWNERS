@@ -1,0 +1,16 @@
+# See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+* @prantakrmkr
+
+# Tenant isolation touches must always be reviewed by the lead maintainer.
+/database/migrations/       @prantakrmkr
+/services/api/src/database/ @prantakrmkr
+tests/tenant-isolation/     @prantakrmkr
+
+# Security-sensitive paths
+/SECURITY.md                @prantakrmkr
+docs/SECURITY.md            @prantakrmkr
+/services/api/src/auth/     @prantakrmkr
+
+# Localization: native Bangla reviewer welcome (add handle here when added)
+packages/contracts/src/locales/bn/  @prantakrmkr

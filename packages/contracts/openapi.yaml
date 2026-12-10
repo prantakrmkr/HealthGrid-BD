@@ -1,0 +1,78 @@
+openapi: 3.1.0
+info:
+  title: HealthGrid BD API
+  version: 0.1.0
+  description: Bangladesh Unified Healthcare Operating System
+servers:
+  - url: http://localhost:4000/api
+    description: Local development
+paths:
+  /health/healthz:
+    get:
+      summary: Liveness probe
+      responses:
+        '200': { description: ok }
+  /health/readyz:
+    get:
+      summary: Readiness probe
+      responses:
+        '200': { description: ready }
+  /auth/login:
+    post:
+      summary: User login
+      responses:
+        '200': { description: ok }
+        '401': { description: invalid credentials }
+  /auth/refresh:
+    post:
+      summary: Refresh access token
+      responses:
+        '200': { description: ok }
+        '401': { description: invalid token }
+  /auth/me:
+    get:
+      summary: Current user
+      responses:
+        '200': { description: ok }
+  /tenants:
+    post:
+      summary: Create a tenant
+      responses:
+        '201': { description: created }
+  /tenants/{id}:
+    get:
+      summary: Get a tenant
+      responses:
+        '200': { description: ok }
+        '404': { description: not found }
+  /facilities:
+    get:
+      summary: List facilities
+      responses:
+        '200': { description: ok }
+    post:
+      summary: Create a facility
+      responses:
+        '201': { description: created }
+  /facilities/{id}:
+    get:
+      summary: Get a facility
+      responses:
+        '200': { description: ok }
+        '404': { description: not found }
+  /users:
+    get:
+      summary: List users
+      responses:
+        '200': { description: ok }
+  /users/{id}/roles:
+    post:
+      summary: Assign a role
+      responses:
+        '201': { description: created }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

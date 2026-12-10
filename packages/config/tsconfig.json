@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "extends": "../../tsconfig.base.json",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "composite": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

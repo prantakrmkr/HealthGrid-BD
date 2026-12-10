@@ -1,0 +1,22 @@
+{
+  "common.appName": "হেলথগ্রিড বিডি",
+  "common.tagline": "বাংলাদেশ একীভূত স্বাস্থ্যসেবা অপারেটিং সিস্টেম",
+  "common.locale.en": "English",
+  "common.locale.bn": "বাংলা",
+  "common.action.login": "সাইন ইন করুন",
+  "common.action.cancel": "বাতিল",
+  "common.action.save": "সংরক্ষণ",
+  "common.action.delete": "মুছুন",
+  "common.action.create": "তৈরি করুন",
+  "common.action.edit": "সম্পাদনা",
+  "nav.admin": "প্রশাসন",
+  "nav.dashboard": "ড্যাশবোর্ড",
+  "nav.facilities": "প্রতিষ্ঠান",
+  "nav.users": "ব্যবহারকারী",
+  "auth.login.title": "সাইন ইন করুন",
+  "auth.login.email": "ইমেইল",
+  "auth.login.password": "পাসওয়ার্ড",
+  "admin.dashboard.welcome": "হেলথগ্রিড বিডি প্রশাসনে স্বাগতম।",
+  "admin.facilities.title": "প্রতিষ্ঠান",
+  "admin.facilities.subtitle": "বর্তমান ভাড়াটিয়ার জন্য প্রতিষ্ঠান পরিচালনা করুন।"
+}

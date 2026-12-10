@@ -1,0 +1,27 @@
+{
+  "name": "@healthgrid/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./locales/*": "./src/locales/*",
+    "./openapi": "./openapi.yaml"
+  },
+  "scripts": {
+    "lint": "eslint \"src/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "i18n:extract": "i18next-parser --config i18next-parser.config.mjs"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "i18next-parser": "^9.0.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.2"
+  }
+}

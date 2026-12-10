@@ -1,0 +1,22 @@
+{
+  "common.appName": "HealthGrid BD",
+  "common.tagline": "Bangladesh Unified Healthcare Operating System",
+  "common.locale.en": "English",
+  "common.locale.bn": "বাংলা",
+  "common.action.login": "Sign in",
+  "common.action.cancel": "Cancel",
+  "common.action.save": "Save",
+  "common.action.delete": "Delete",
+  "common.action.create": "Create",
+  "common.action.edit": "Edit",
+  "nav.admin": "Admin",
+  "nav.dashboard": "Dashboard",
+  "nav.facilities": "Facilities",
+  "nav.users": "Users",
+  "auth.login.title": "Sign in",
+  "auth.login.email": "Email",
+  "auth.login.password": "Password",
+  "admin.dashboard.welcome": "Welcome to HealthGrid BD admin.",
+  "admin.facilities.title": "Facilities",
+  "admin.facilities.subtitle": "Manage facilities for the current tenant."
+}
